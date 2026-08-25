@@ -1,0 +1,6 @@
+{
+  "name": "Phone",
+  "description": "Smart phone call and dialer app with interactive keypad, call logs, contacts management, voicemails, and full-screen active call controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
